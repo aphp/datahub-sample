@@ -10077,7 +10077,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10103,7 +10103,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: identifier_ins_value
+      fieldPath: ins_nir_identifier
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10181,7 +10181,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: death_source
+      fieldPath: deceased_extension_death_source
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10207,7 +10207,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: address_latitude
+      fieldPath: address_extension_geolocation_latitude
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10220,7 +10220,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: address_longitude
+      fieldPath: address_extension_geolocation_longitude
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10233,7 +10233,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: address_iris_code
+      fieldPath: address_extension_census_tract
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10246,7 +10246,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: address_iris_label
+      fieldPath: address_extension_census_tract
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10259,7 +10259,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_patient
       env: PROD
-      fieldPath: address_geo_code
+      fieldPath: address_extension_pmsi_code_geo_code
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10325,7 +10325,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_encounter
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10495,7 +10495,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_condition
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10560,7 +10560,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_condition
       env: PROD
-      fieldPath: code_cim10
+      fieldPath: code
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10652,7 +10652,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_procedure
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10691,7 +10691,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_procedure
       env: PROD
-      fieldPath: code_ccam
+      fieldPath: code
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10796,7 +10796,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_observation
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10848,7 +10848,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_observation
       env: PROD
-      fieldPath: code_loinc
+      fieldPath: code
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -10979,7 +10979,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_observation_component
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -11005,7 +11005,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_observation_component
       env: PROD
-      fieldPath: code_loinc
+      fieldPath: code
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -11085,7 +11085,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_medication_request
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
@@ -11294,7 +11294,7 @@ fineGrainedLineages:
       platform: postgres
       name: semantic_layer_public_fhir_medication_administration
       env: PROD
-      fieldPath: fhir_id
+      fieldPath: id
     operation: "IDENTITY"
     confidence: 1.0
 
