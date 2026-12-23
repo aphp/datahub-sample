@@ -186,31 +186,31 @@ schema:
     - name: fk_actes_patient
       sourceFields:
         - platform: postgres
-          name: ehr_schema_actes
+          name: ehr_public_actes
           env: PROD
           fieldPath: patient_id
       foreignDataset:
         platform: postgres
-        name: ehr_schema_patient
+        name: ehr_public_patient
         env: PROD
       foreignFields:
         - platform: postgres
-          name: ehr_schema_patient
+          name: ehr_public_patient
           env: PROD
           fieldPath: patient_id
     - name: fk_donnees_pmsi_pmsi
       sourceFields:
         - platform: postgres
-          name: ehr_schema_actes
+          name: ehr_public_actes
           env: PROD
           fieldPath: pmsi_id
       foreignDataset:
         platform: postgres
-        name: ehr_schema_donnees_pmsi
+        name: ehr_public_donnees_pmsi
         env: PROD
       foreignFields:
         - platform: postgres
-          name: ehr_schema_donnees_pmsi
+          name: ehr_public_donnees_pmsi
           env: PROD
           fieldPath: pmsi_id
 properties:
@@ -308,16 +308,16 @@ schema:
     - name: fk_administration_patient
       sourceFields:
         - platform: postgres
-          name: ehr_schema_administration
+          name: ehr_public_administration
           env: PROD
           fieldPath: patient_id
       foreignDataset:
         platform: postgres
-        name: ehr_schema_patient
+        name: ehr_public_patient
         env: PROD
       foreignFields:
         - platform: postgres
-          name: ehr_schema_patient
+          name: ehr_public_patient
           env: PROD
           fieldPath: patient_id
 properties:
@@ -429,16 +429,16 @@ schema:
     - name: fk_biologie_patient
       sourceFields:
         - platform: postgres
-          name: biologie
+          name: ehr_public_biologie
           env: PROD
           fieldPath: patient_id
       foreignDataset:
         platform: postgres
-        name: ehr_schema_patient
+        name: ehr_public_patient
         env: PROD
       foreignFields:
         - platform: postgres
-          name: ehr_schema_patient
+          name: ehr_public_patient
           env: PROD
           fieldPath: patient_id
 properties:
