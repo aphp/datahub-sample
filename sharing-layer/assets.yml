@@ -1867,6 +1867,19 @@ schema:
       description: Code de l'unité dans le système de terminologie.
       nativeDataType: code
 
+    # ── request : Reference(MedicationRequest) ───────────────────────────────
+    - fieldPath: request
+      type: record
+      nullable: true
+      description: Prescription à l'origine de l'administration.
+      nativeDataType: Reference(MedicationRequest)
+
+    - fieldPath: request.reference
+      type: string
+      nullable: true
+      description: Référence littérale à la prescription (ex. "MedicationRequest/789").
+      nativeDataType: string
+
 properties:
   fhir.resource_type: "MedicationAdministration"
   fhir.version: "4.0.1"
@@ -2710,6 +2723,25 @@ schema:
       type: string
       nullable: true
       description: Représentation textuelle libre du code de procédure.
+      nativeDataType: string
+
+    # ── performer : BackboneElement[] ────────────────────────────────────────
+    - fieldPath: performer
+      type: array
+      nullable: true
+      description: Personnes ayant réalisé la procédure.
+      nativeDataType: BackboneElement
+
+    - fieldPath: performer.actor
+      type: record
+      nullable: true
+      description: Référence au professionnel ayant réalisé la procédure.
+      nativeDataType: Reference(Practitioner)
+
+    - fieldPath: performer.actor.display
+      type: string
+      nullable: true
+      description: Libellé du professionnel ayant réalisé la procédure.
       nativeDataType: string
 
 properties:
