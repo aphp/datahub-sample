@@ -113,9 +113,9 @@ tags:
   - aphp:access
   - aphp:overview
 owners:
-  - owner: "antoine.sansegundo@aphp.fr"
+  - owner: "responsable.technique1@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -249,9 +249,9 @@ tags:
   - aphp:overview
 
 owners:
-  - owner: "david.ouagne@aphp.fr"
+  - owner: "responsable.technique2@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -406,9 +406,9 @@ tags:
   - aphp:overview
 
 owners:
-  - owner: "christophe.andre@aphp.fr"
+  - owner: "responsable.technique3@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -554,9 +554,9 @@ tags:
   - aphp:overview
 
 owners:
-  - owner: "antoine.sansegundo@aphp.fr"
+  - owner: "responsable.technique1@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -708,9 +708,9 @@ tags:
   - aphp:overview
 
 owners:
-  - owner: "david.ouagne@aphp.fr"
+  - owner: "responsable.technique2@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -926,9 +926,9 @@ tags:
   - "aphp:overview"
 
 owners:
-  - owner: "antoine.sansegundo@aphp.fr"
+  - owner: "responsable.technique1@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -1009,9 +1009,9 @@ glossaryTerms:
   - aphp:maternite
 
 owners:
-  - owner: "antoine.sansegundo@aphp.fr"
+  - owner: "responsable.technique1@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -1047,9 +1047,9 @@ glossaryTerms:
   - aphp:medico-administrative
 
 owners:
-  - owner: "antoine.sansegundo@aphp.fr"
+  - owner: "responsable.technique1@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
@@ -1108,9 +1108,9 @@ glossaryTerms:
   - aphp:medico-administrative
 
 owners:
-  - owner: "antoine.sansegundo@aphp.fr"
+  - owner: "responsable.technique1@example.org"
     type: TECHNICAL_OWNER
-  - owner: "christel.gerardin@aphp.fr"
+  - owner: "responsable.metier1@example.org"
     type: BUSINESS_OWNER
 
 structuredProperties:
