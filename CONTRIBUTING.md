@@ -33,7 +33,7 @@ Types utilisés : `feat`, `fix`, `test`, `docs`, `chore`. Sujet à l'impératif,
 2. Faites une pull request sur [github.com/aphp/datahub-sample](https://github.com/aphp/datahub-sample) qui décrit :
    - la couche concernée,
    - l'impact sur les entités DataHub existantes (un renommage de terme ou de domaine casse les références dans les autres `assets.yml`),
-   - si possible, le résultat d'une ré-ingestion locale sans avertissement `reference to an undeclared entity`.
+   - le résultat de `datahub ingest -c recipe-validate.toml`, qui doit réussir (voir [Valider les métadonnées](./README.md#valider-les-métadonnées)).
 3. Les commits suivent le format `type: Résumé court` (`feat`, `fix`, `docs`...) avec un corps expliquant le *pourquoi* du changement, à l'image de l'historique du dépôt.
 
 En contribuant, vous acceptez que vos contributions soient distribuées sous la licence du projet (voir [`LICENSE`](./LICENSE)).
