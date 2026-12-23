@@ -964,12 +964,9 @@ entityTypes: [dataProduct]
 kind: STRUCTURED_PROPERTY
 qualifiedName: "healthdcatap.applicableLegislation"
 displayName: "Législation applicable"
-description: "dcatap:applicableLegislation"
+description: "dcatap:applicableLegislation — texte de loi qui impose de créer ou de gérer le jeu de données. Codes connus : REGULATION (EU) 2025/327 (espace européen des données de santé, EHDS), REGULATION (EU) 2022/868 (gouvernance des données), COMMISSION IMPLEMENTING REGULATION (EU) 2023/138 (données de forte valeur) ; l'URI absolue d'un autre texte est aussi acceptée. Toute autre valeur n'est pas exportée."
 cardinality: MULTIPLE
 valueType: "string"
-allowedValues:
-  - value: "COMMISSION IMPLEMENTING REGULATION (EU) 2023/138"
-    description: "Règlement d'exécution (UE) 2023/138 de la Commission"
 entityTypes: [dataProduct]
 ---
 kind: STRUCTURED_PROPERTY

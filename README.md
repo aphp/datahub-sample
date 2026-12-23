@@ -27,7 +27,7 @@ Le vocabulaire métier (concepts patient, séjour, PMSI, codifications...) et le
 
 Les propriétés structurées `healthdcatap.*` déclarées dans `setup/assets.yml` sont les définitions canoniques de [`dh-healthdcat`](https://github.com/davidouagne/datahub-healthdcat-ap-exporter) (`dh-healthdcat properties`), alignées sur **HealthDCAT-AP Release 8** : base légale RGPD, catégorie de données de santé, éditeur, droits d'accès, couverture temporelle/géographique, etc. Elles s'appliquent aux `DATA_PRODUCT` et, pour certaines (URL d'accès et de téléchargement, format et statut de distribution), aux `DATASET`.
 
-L'export HealthDCAT-AP de ces métadonnées demande `dh-healthdcat` 0.7.0 ou plus, avec une URI de base déclarée dans le profil (`base_uri`) ou par `--base-uri` : voir les guides de migration [0.3.0](https://github.com/davidouagne/datahub-healthdcat-ap-exporter/blob/main/docs/migration-0.3.0.md) et [0.6.0](https://github.com/davidouagne/datahub-healthdcat-ap-exporter/blob/main/docs/migration-0.6.0.md). Une instance DataHub chargée avec les anciennes définitions est à recréer : DataHub refuse de retirer une valeur autorisée ou un type d'entité d'une propriété existante.
+L'export HealthDCAT-AP de ces métadonnées demande `dh-healthdcat` 0.8.0 ou plus, avec une URI de base déclarée dans le profil (`base_uri`) ou par `--base-uri` : voir les guides de migration [0.3.0](https://github.com/davidouagne/datahub-healthdcat-ap-exporter/blob/main/docs/migration-0.3.0.md) et [0.6.0](https://github.com/davidouagne/datahub-healthdcat-ap-exporter/blob/main/docs/migration-0.6.0.md). Une instance DataHub chargée avec les anciennes définitions est à recréer : DataHub refuse de retirer une valeur autorisée ou un type d'entité d'une propriété existante.
 
 ## Contribution
 
