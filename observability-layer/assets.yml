@@ -695,12 +695,12 @@ topSqlQueries:
 userCounts:
   - user: "urn:li:corpuser:etl-pipeline"
     count: 298
-  - user: "urn:li:corpuser:jdupont"
+  - user: "urn:li:corpuser:utilisateur1"
     count: 148
-    userEmail: "j.dupont@aphp.fr"
-  - user: "urn:li:corpuser:mmartin"
+    userEmail: "utilisateur1@example.org"
+  - user: "urn:li:corpuser:utilisateur2"
     count: 97
-    userEmail: "m.martin@aphp.fr"
+    userEmail: "utilisateur2@example.org"
   - user: "urn:li:corpuser:quality-bot"
     count: 72
   - user: "urn:li:corpuser:fhir-export-svc"
@@ -755,12 +755,12 @@ topSqlQueries:
 userCounts:
   - user: "urn:li:corpuser:etl-pipeline"
     count: 298
-  - user: "urn:li:corpuser:jdupont"
+  - user: "urn:li:corpuser:utilisateur1"
     count: 148
-    userEmail: "j.dupont@aphp.fr"
-  - user: "urn:li:corpuser:mmartin"
+    userEmail: "utilisateur1@example.org"
+  - user: "urn:li:corpuser:utilisateur2"
     count: 97
-    userEmail: "m.martin@aphp.fr"
+    userEmail: "utilisateur2@example.org"
   - user: "urn:li:corpuser:quality-bot"
     count: 72
   - user: "urn:li:corpuser:fhir-export-svc"
