@@ -1133,11 +1133,10 @@ assets:
 # ==============================================================================
 # DataProduct de test — exporteur HealthDCAT-AP (dh-healthdcat-exporter)
 #
-# Toutes les propriétés obligatoires du profil SHACL "ehds" du HDH sont
-# renseignées : un `dh-healthdcat export-file --urn urn:li:dataProduct:test-healthdcat-ap-sample`
-# doit produire un Turtle conforme (à l'exception de dcat:byteSize, lecture
-# de datasetProfile non implémentée en v1 — voir docs/mapping.md du dépôt
-# de l'exporteur). Auto-suffisant : ne dépend d'aucun autre fichier layer,
+# Toutes les propriétés exigées par HealthDCAT-AP Release 8 pour un jeu
+# NON_PUBLIC sont renseignées : un `dh-healthdcat export-file --urn urn:li:dataProduct:test-healthdcat-ap-sample`
+# doit produire un Turtle conforme (voir docs/mapping.md du dépôt de
+# l'exporteur). Auto-suffisant : ne dépend d'aucun autre fichier layer,
 # seulement de setup/assets.yml (structured properties, tag dcat:sample,
 # domaine "Parcours patient").
 #
@@ -1153,6 +1152,11 @@ env: PROD
 displayName: "Patient (test HealthDCAT-AP)"
 description: "Distribution de test — ressources FHIR Patient, format NDJSON."
 externalUrl: "https://s3.aphp.fr/test-healthdcat/Patient.ndjson"
+structuredProperties:
+  healthdcatap.accessUrl: "https://s3.aphp.fr/test-healthdcat/"
+  healthdcatap.downloadUrl: "https://s3.aphp.fr/test-healthdcat/Patient.ndjson"
+  healthdcatap.distributionFormat: "JSON"   # NDJSON absent du vocabulaire européen
+  healthdcatap.distributionStatus: "COMPLETED"
 schema:
   fields:
     - fieldPath: id
@@ -1172,7 +1176,7 @@ schema:
       description: "Date de naissance (YYYY-MM-DD)."
       nativeDataType: "http://hl7.org/fhirpath/System.Date"
 ---
-# dcat:byteSize (healthdcatap:healthDistribution_Shape, =1 obligatoire) se lit
+# dcat:byteSize (facultatif en Release 8) se lit
 # depuis l'aspect timeseries datasetProfile, jamais depuis un champ de
 # kind: DATASET (DatasetDoc n'en a pas — voir docs/mapping.md du dépôt de
 # l'exporteur). Un adms:sample n'en a pas besoin : aucun profil pour
@@ -1195,6 +1199,11 @@ env: PROD
 displayName: "Échantillon Patient (test HealthDCAT-AP)"
 description: "Échantillon public de démonstration — quelques ressources FHIR Patient synthétiques."
 externalUrl: "https://s3.aphp.fr/test-healthdcat/Patient_sample.ndjson"
+structuredProperties:
+  healthdcatap.accessUrl: "https://s3.aphp.fr/test-healthdcat/"
+  healthdcatap.downloadUrl: "https://s3.aphp.fr/test-healthdcat/Patient_sample.ndjson"
+  healthdcatap.distributionFormat: "JSON"   # NDJSON absent du vocabulaire européen
+  healthdcatap.distributionStatus: "COMPLETED"
 tags:
   - "dcat:sample"
 schema:
@@ -1227,7 +1236,7 @@ owners:
 structuredProperties:
   # --- Identité / description ---
   healthdcatap.acronym: "TEST-HDCAT"
-  healthdcatap.datasetType: "PERSONAL_DATA"
+  healthdcatap.datasetType: "SYNTHETIC_DATA"
   healthdcatap.accessRights: "NON_PUBLIC"
   healthdcatap.applicableLegislation: "COMMISSION IMPLEMENTING REGULATION (EU) 2023/138"
   healthdcatap.language: "FRA"
@@ -1241,8 +1250,13 @@ structuredProperties:
   # --- Contexte réglementaire / santé ---
   healthdcatap.provenance: "Jeu de démonstration synthétique, sans donnée patient réelle."
   healthdcatap.purpose: "Validation technique de l'export HealthDCAT-AP."
-  healthdcatap.legalBasis: "eu-gdpr:A9-2-j"
-  healthdcatap.personalData: "HealthRecord"
+  healthdcatap.legalBasis:
+    - "eu-gdpr:A6-1-e"
+    - "eu-gdpr:A9-2-j"
+  healthdcatap.personalData:
+    - "HealthRecord"
+    - "BirthDate"
+    - "Gender"
   healthdcatap.healthCategory: "HRAD"
   healthdcatap.healthTheme: "health_systems"
   healthdcatap.spatialCoverage: "FRA"
@@ -1253,7 +1267,11 @@ structuredProperties:
   healthdcatap.publisherEmail: "eds-contact@aphp.fr"
   healthdcatap.publisherType: "Hospital or Healthcare System"
   healthdcatap.publisherNote: "Entrepôt de Données de Santé de l'AP-HP."
-  healthdcatap.trustedDataHolder: "true"
+
+  # --- Créateur (dct:creator) ---
+  healthdcatap.creatorName: "Équipe Data Engineering de l'EDS (test)"
+  healthdcatap.creatorHomepage: "https://eds.aphp.fr"
+  healthdcatap.creatorEmail: "eds-data-engineering@aphp.fr"
 
   # --- HDAB (healthdcatap:hdab) ---
   healthdcatap.hdabName: "Health Data Hub"
@@ -1271,6 +1289,8 @@ structuredProperties:
   healthdcatap.referenceSpecification: "HL7-FHIR-R4"
   healthdcatap.coding: "SNOMED-CT"
   healthdcatap.temporalCoverageStart: "2026-01-01"
+  healthdcatap.temporalCoverageEnd: "2026-06-30"
+  healthdcatap.isReferencedBy: "https://doi.org/10.5555/12345678"   # DOI fictif (préfixe de test)
   healthdcatap.retentionPeriodStart: "2026-01-01"
   healthdcatap.retentionPeriodEnd: "2036-01-01"
 assets:
@@ -1299,6 +1319,11 @@ env: PROD
 displayName: "Patient (test HealthDCAT-AP #2)"
 description: "Distribution de test #2 — ressources FHIR Patient, format NDJSON."
 externalUrl: "https://s3.aphp.fr/test-healthdcat/Patient2.ndjson"
+structuredProperties:
+  healthdcatap.accessUrl: "https://s3.aphp.fr/test-healthdcat/"
+  healthdcatap.downloadUrl: "https://s3.aphp.fr/test-healthdcat/Patient2.ndjson"
+  healthdcatap.distributionFormat: "JSON"   # NDJSON absent du vocabulaire européen
+  healthdcatap.distributionStatus: "COMPLETED"
 schema:
   fields:
     - fieldPath: id
@@ -1336,6 +1361,11 @@ env: PROD
 displayName: "Échantillon Patient (test HealthDCAT-AP #2)"
 description: "Échantillon public de démonstration #2 — quelques ressources FHIR Patient synthétiques."
 externalUrl: "https://s3.aphp.fr/test-healthdcat/Patient2_sample.ndjson"
+structuredProperties:
+  healthdcatap.accessUrl: "https://s3.aphp.fr/test-healthdcat/"
+  healthdcatap.downloadUrl: "https://s3.aphp.fr/test-healthdcat/Patient2_sample.ndjson"
+  healthdcatap.distributionFormat: "JSON"   # NDJSON absent du vocabulaire européen
+  healthdcatap.distributionStatus: "COMPLETED"
 tags:
   - "dcat:sample"
 schema:
@@ -1370,7 +1400,7 @@ owners:
 structuredProperties:
   # --- Identité / description ---
   healthdcatap.acronym: "TEST-HDCAT-2"
-  healthdcatap.datasetType: "PERSONAL_DATA"
+  healthdcatap.datasetType: "SYNTHETIC_DATA"
   healthdcatap.accessRights: "NON_PUBLIC"
   healthdcatap.applicableLegislation: "COMMISSION IMPLEMENTING REGULATION (EU) 2023/138"
   healthdcatap.language: "FRA"
@@ -1384,8 +1414,13 @@ structuredProperties:
   # --- Contexte réglementaire / santé ---
   healthdcatap.provenance: "Jeu de démonstration synthétique, sans donnée patient réelle."
   healthdcatap.purpose: "Validation technique du filtrage par tag de l'exporteur HealthDCAT-AP."
-  healthdcatap.legalBasis: "eu-gdpr:A9-2-j"
-  healthdcatap.personalData: "HealthRecord"
+  healthdcatap.legalBasis:
+    - "eu-gdpr:A6-1-e"
+    - "eu-gdpr:A9-2-j"
+  healthdcatap.personalData:
+    - "HealthRecord"
+    - "BirthDate"
+    - "Gender"
   healthdcatap.healthCategory: "HRAD"
   healthdcatap.healthTheme: "health_systems"
   healthdcatap.spatialCoverage: "FRA"
@@ -1396,7 +1431,11 @@ structuredProperties:
   healthdcatap.publisherEmail: "eds-contact@aphp.fr"
   healthdcatap.publisherType: "Hospital or Healthcare System"
   healthdcatap.publisherNote: "Entrepôt de Données de Santé de l'AP-HP."
-  healthdcatap.trustedDataHolder: "true"
+
+  # --- Créateur (dct:creator) ---
+  healthdcatap.creatorName: "Équipe Data Engineering de l'EDS (test)"
+  healthdcatap.creatorHomepage: "https://eds.aphp.fr"
+  healthdcatap.creatorEmail: "eds-data-engineering@aphp.fr"
 
   # --- HDAB (healthdcatap:hdab) ---
   healthdcatap.hdabName: "Health Data Hub"
@@ -1414,6 +1453,8 @@ structuredProperties:
   healthdcatap.referenceSpecification: "HL7-FHIR-R4"
   healthdcatap.coding: "SNOMED-CT"
   healthdcatap.temporalCoverageStart: "2026-01-01"
+  healthdcatap.temporalCoverageEnd: "2026-06-30"
+  healthdcatap.isReferencedBy: "https://doi.org/10.5555/12345678"   # DOI fictif (préfixe de test)
   healthdcatap.retentionPeriodStart: "2026-01-01"
   healthdcatap.retentionPeriodEnd: "2036-01-01"
 assets:
