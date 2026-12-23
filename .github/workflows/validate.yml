@@ -1,0 +1,39 @@
+name: Validation des métadonnées
+
+# Lance recipe-validate.toml : rien n'est envoyé à DataHub, aucun secret nécessaire.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DATAHUB_TELEMETRY_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Installer uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: false
+          python-version: "3.13"
+
+      - name: Valider les métadonnées
+        run: >-
+          uvx --from acryl-datahub --with datahub-yaml-source==0.11.0
+          datahub ingest -c recipe-validate.toml

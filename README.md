@@ -28,7 +28,9 @@ pip install "datahub-yaml-source>=0.11.0"
 datahub ingest -c recipe-validate.toml
 ```
 
-La commande échoue si un document cite un dataset, une colonne, un tag ou un terme non déclaré, si une clé YAML est dupliquée ou si un champ n'est pas reconnu. Une clé dupliquée ou un champ non reconnu l'arrête à la première erreur ; les références et colonnes en défaut sont listées ensemble.
+La commande échoue si un document cite un dataset, une colonne, un tag ou un terme non déclaré, si une clé YAML est dupliquée ou si un champ n'est pas reconnu. Une clé dupliquée ou un champ non reconnu l'arrête à la première erreur ; les références et colonnes en défaut sont listées ensemble. Le workflow [`validate.yml`](./.github/workflows/validate.yml) la lance sur chaque pull request et sur `main`.
+
+Pour importer ces métadonnées, listez de même les répertoires de couche dans `path`, et non la racine du dépôt : le connecteur lit tous les fichiers YAML qu'il trouve, y compris ceux de `.github/`.
 
 ## Glossaire et modèle de domaine
 
