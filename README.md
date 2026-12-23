@@ -19,6 +19,17 @@ Chaque répertoire correspond à une couche du pipeline de données et contient 
 | `observability-layer/` | Profils de datasets (statistiques par colonne, volumétrie) |
 | `dataproduct-layer/` | Data Products exposés aux utilisateurs finaux (Cohort360, Pilote, Datalab), avec leur documentation et leurs métadonnées HealthDCAT-AP |
 
+## Valider les métadonnées
+
+La recette [`recipe-validate.toml`](./recipe-validate.toml) contrôle la cohérence du dépôt sans rien envoyer à DataHub :
+
+```bash
+pip install "datahub-yaml-source>=0.11.0"
+datahub ingest -c recipe-validate.toml
+```
+
+La commande échoue si un document cite un dataset, une colonne, un tag ou un terme non déclaré, si une clé YAML est dupliquée ou si un champ n'est pas reconnu. Une clé dupliquée ou un champ non reconnu l'arrête à la première erreur ; les références et colonnes en défaut sont listées ensemble.
+
 ## Glossaire et modèle de domaine
 
 Le vocabulaire métier (concepts patient, séjour, PMSI, codifications...) et les décisions de modélisation sont documentés dans [`GLOSSARY.md`](./GLOSSARY.md). À consulter avant d'ajouter ou de renommer un terme de glossaire, pour éviter de recréer un doublon.
