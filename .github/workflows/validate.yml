@@ -35,5 +35,5 @@ jobs:
 
       - name: Valider les métadonnées
         run: >-
-          uvx --from acryl-datahub --with datahub-yaml-source==0.11.0
+          uvx --from acryl-datahub --with datahub-yaml-source==0.12.0
           datahub ingest -c recipe-validate.toml
