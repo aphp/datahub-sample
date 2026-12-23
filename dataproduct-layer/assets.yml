@@ -265,7 +265,7 @@ structuredProperties:
     - "ORBIS®"
     - "AREM"
   healthdcatap.publishingFrequency: "DAILY"
-  healthdcatap.numberOfRecords: "1000000000"
+  healthdcatap.numberOfRecords: 12000000
   healthdcatap.referenceSpecification: "HL7-FHIR-R4"
   healthdcatap.temporalCoverageStart: "2019-01-01"
   healthdcatap.legalBasis:
@@ -1056,7 +1056,7 @@ structuredProperties:
   fr.aphp.panorama.data-source: "ORBIS®"
   fr.aphp.panorama.habilitation: "Restreint aux équipes de soin"
   healthdcatap.publishingFrequency: "DAILY"
-  healthdcatap.numberOfRecords: "20000000000"
+  healthdcatap.numberOfRecords: 1482300
   healthdcatap.referenceSpecification: "HL7-FHIR-R4"
   healthdcatap.temporalCoverageStart: "2017-01-01"
   healthdcatap.legalBasis:
@@ -1116,7 +1116,7 @@ structuredProperties:
   fr.aphp.panorama.data-format: "Données structurées"
   fr.aphp.panorama.data-source: "Hub d'intégration"
   healthdcatap.publishingFrequency: "MONTHLY"
-  healthdcatap.numberOfRecords: "9000000000"
+  healthdcatap.numberOfRecords: 1482300
   healthdcatap.referenceSpecification: "OMOP-CDM-5.4"
   healthdcatap.temporalCoverageStart: "2017-01-01"
 assets:

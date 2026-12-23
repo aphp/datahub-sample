@@ -1345,11 +1345,11 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14861
+  rowCount: 1482300
   nativeResults:
     success_pct: "100.0"
     null_count: "0"
-    row_count: "14861"
+    row_count: "1482300"
 ---
 # 4 — Uniqueness check #1 (duckdb / stg_ehr__patient)
 aspectName: ASSERTION_RUN_EVENT
@@ -1362,11 +1362,11 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14798
+  rowCount: 1482300
   nativeResults:
     success_pct: "100.0"
     duplicate_count: "0"
-    row_count: "14798"
+    row_count: "1482300"
 ---
 # 5 — Uniqueness check #2 (duckdb / stg_ehr__patient)
 aspectName: ASSERTION_RUN_EVENT
@@ -1379,11 +1379,11 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14798
+  rowCount: 1482300
   nativeResults:
     success_pct: "100.0"
     duplicate_count: "0"
-    row_count: "14798"
+    row_count: "1482300"
 ---
 # ─── Assertion: warehouse-fhir-semantic-layer-fhir_patient.fhir_id-compleness-check ──────────────────────────────────────────────
 aspectName: ASSERTION_RUN_EVENT
@@ -1396,10 +1396,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14861
+  rowCount: 1482300
   nativeResults:
     success_pct: "100.0"
-    row_count: "14861"
+    row_count: "1482300"
     null_count: "0"
 ---
 # ─── Assertion: warehouse-fhir-semantic-layer-fhir_patient.fhir_id-compleness-check ───
@@ -1414,10 +1414,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14846
+  rowCount: 1481930
   nativeResults:
     success_pct: "100.0"
-    row_count: "14846"
+    row_count: "1481930"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1430,10 +1430,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15080
+  rowCount: 1481560
   nativeResults:
     success_pct: "100.0"
-    row_count: "15080"
+    row_count: "1481560"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1446,10 +1446,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15110
+  rowCount: 1481190
   nativeResults:
     success_pct: "100.0"
-    row_count: "15110"
+    row_count: "1481190"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1462,10 +1462,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15102
+  rowCount: 1480820
   nativeResults:
     success_pct: "100.0"
-    row_count: "15102"
+    row_count: "1480820"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1478,10 +1478,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14797
+  rowCount: 1480450
   nativeResults:
     success_pct: "100.0"
-    row_count: "14797"
+    row_count: "1480450"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1494,10 +1494,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14972
+  rowCount: 1480080
   nativeResults:
     success_pct: "100.0"
-    row_count: "14972"
+    row_count: "1480080"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1510,10 +1510,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15219
+  rowCount: 1479710
   nativeResults:
     success_pct: "100.0"
-    row_count: "15219"
+    row_count: "1479710"
     null_count: "0"
 ---
 # FAILURE — null_count: 30
@@ -1527,11 +1527,11 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: FAILURE
-  rowCount: 15163
+  rowCount: 1479340
   missingCount: 30
   nativeResults:
     success_pct: "99.8"
-    row_count: "15163"
+    row_count: "1479340"
     null_count: "30"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1544,10 +1544,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14741
+  rowCount: 1478970
   nativeResults:
     success_pct: "100.0"
-    row_count: "14741"
+    row_count: "1478970"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1560,10 +1560,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14916
+  rowCount: 1478600
   nativeResults:
     success_pct: "100.0"
-    row_count: "14916"
+    row_count: "1478600"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1576,10 +1576,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15077
+  rowCount: 1478230
   nativeResults:
     success_pct: "100.0"
-    row_count: "15077"
+    row_count: "1478230"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1592,10 +1592,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14747
+  rowCount: 1477860
   nativeResults:
     success_pct: "100.0"
-    row_count: "14747"
+    row_count: "1477860"
     null_count: "0"
 ---
 # FAILURE — null_count: 49
@@ -1609,11 +1609,11 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: FAILURE
-  rowCount: 15021
+  rowCount: 1477490
   missingCount: 49
   nativeResults:
     success_pct: "99.67"
-    row_count: "15021"
+    row_count: "1477490"
     null_count: "49"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1626,10 +1626,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15184
+  rowCount: 1477120
   nativeResults:
     success_pct: "100.0"
-    row_count: "15184"
+    row_count: "1477120"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1642,10 +1642,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15208
+  rowCount: 1476750
   nativeResults:
     success_pct: "100.0"
-    row_count: "15208"
+    row_count: "1476750"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1658,10 +1658,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14755
+  rowCount: 1476380
   nativeResults:
     success_pct: "100.0"
-    row_count: "14755"
+    row_count: "1476380"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1674,10 +1674,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15274
+  rowCount: 1476010
   nativeResults:
    success_pct: "100.0"
-   row_count: "15274"
+   row_count: "1476010"
    null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1690,10 +1690,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14904
+  rowCount: 1475640
   nativeResults:
     success_pct: "100.0"
-    row_count: "14904"
+    row_count: "1475640"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1706,10 +1706,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15183
+  rowCount: 1475270
   nativeResults:
     success_pct: "100.0"
-    row_count: "15183"
+    row_count: "1475270"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1722,10 +1722,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15185
+  rowCount: 1474900
   nativeResults:
     success_pct: "100.0"
-    row_count: "15185"
+    row_count: "1474900"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1738,10 +1738,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14832
+  rowCount: 1474530
   nativeResults:
     success_pct: "100.0"
-    row_count: "14832"
+    row_count: "1474530"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1754,10 +1754,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15089
+  rowCount: 1474160
   nativeResults:
     success_pct: "100.0"
-    row_count: "15089"
+    row_count: "1474160"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1770,10 +1770,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14715
+  rowCount: 1473790
   nativeResults:
     success_pct: "100.0"
-    row_count: "14715"
+    row_count: "1473790"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1786,10 +1786,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14831
+  rowCount: 1473420
   nativeResults:
     success_pct: "100.0"
-    row_count: "14831"
+    row_count: "1473420"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1802,10 +1802,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14953
+  rowCount: 1473050
   nativeResults:
     success_pct: "100.0"
-    row_count: "14953"
+    row_count: "1473050"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1818,10 +1818,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15235
+  rowCount: 1472680
   nativeResults:
     success_pct: "100.0"
-    row_count: "15235"
+    row_count: "1472680"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1834,10 +1834,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15141
+  rowCount: 1472310
   nativeResults:
     success_pct: "100.0"
-    row_count: "15141"
+    row_count: "1472310"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1850,10 +1850,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 14865
+  rowCount: 1471940
   nativeResults:
     success_pct: "100.0"
-    row_count: "14865"
+    row_count: "1471940"
     null_count: "0"
 ---
 aspectName: ASSERTION_RUN_EVENT
@@ -1866,10 +1866,10 @@ partitionSpec:
   partition: "FULL_TABLE_SNAPSHOT"
 result:
   type: SUCCESS
-  rowCount: 15083
+  rowCount: 1471570
   nativeResults:
     success_pct: "100.0"
-    row_count: "15083"
+    row_count: "1471570"
     null_count: "0"
 ---
 # ═══════════════════════════════════════════════════════════════════════════
