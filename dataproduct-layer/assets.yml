@@ -1239,7 +1239,7 @@ structuredProperties:
   healthdcatap.acronym: "TEST-HDCAT"
   healthdcatap.datasetType: "SYNTHETIC_DATA"
   healthdcatap.accessRights: "NON_PUBLIC"
-  healthdcatap.applicableLegislation: "COMMISSION IMPLEMENTING REGULATION (EU) 2023/138"
+  healthdcatap.applicableLegislation: "REGULATION (EU) 2025/327"   # règlement EHDS
   healthdcatap.language: "FRA"
   healthdcatap.issued: "2026-01-01"
 
@@ -1403,7 +1403,7 @@ structuredProperties:
   healthdcatap.acronym: "TEST-HDCAT-2"
   healthdcatap.datasetType: "SYNTHETIC_DATA"
   healthdcatap.accessRights: "NON_PUBLIC"
-  healthdcatap.applicableLegislation: "COMMISSION IMPLEMENTING REGULATION (EU) 2023/138"
+  healthdcatap.applicableLegislation: "REGULATION (EU) 2025/327"   # règlement EHDS
   healthdcatap.language: "FRA"
   healthdcatap.issued: "2026-01-01"
 
