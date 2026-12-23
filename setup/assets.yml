@@ -74,118 +74,118 @@ description: "Périmètre projet Acces"
 ---
 kind: TAG
 name: "aphp:overview"
-description: "?"
+description: "Data Product présenté dans la vue d'ensemble de Panorama EDS"
 ---
 kind: GLOSSARY_NODE
 id: fhir:Resource
 name: HL7 FHIR Resource
-definition: "TODO"
+definition: "Ressources du standard HL7 FHIR R4 utilisées par la couche sémantique de l'EDS"
 ---
 kind: GLOSSARY_TERM
 id: fhir:Patient
 name: HL7 FHIR Patient
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant l'identité et les données démographiques d'une personne prise en charge"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_TERM
 id: fhir:Encounter
 name: HL7 FHIR Encounter
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant une interaction entre un patient et un prestataire de soins (consultation, passage aux urgences, hospitalisation)"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_TERM
 id: fhir:Condition
 name: HL7 FHIR Condition
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant un problème de santé ou un diagnostic, codé ici en CIM-10"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_TERM
 id: fhir:MedicationAdministration
 name: HL7 FHIR MedicationAdministration
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant l'administration effective d'un médicament à un patient"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_TERM
 id: fhir:MedicationRequest
 name: HL7 FHIR MedicationRequest
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant la prescription d'un médicament pour un patient"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_TERM
 id: fhir:Observation
 name: HL7 FHIR Observation
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant une mesure ou un constat sur un patient (résultat de biologie, constante, mode de vie)"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_TERM
 id: fhir:Procedure
 name: HL7 FHIR Procedure
-definition: "TODO"
+definition: "Ressource FHIR R4 décrivant un acte réalisé sur un patient, codé ici en CCAM"
 parentNode: fhir:Resource
 ---
 kind: GLOSSARY_NODE
 id: omop:Concept
 name: OMOP CDM Concept
-definition: "TODO"
+definition: "Tables du modèle commun de données OMOP CDM 5.4 alimentées par l'EDS"
 ---
 kind: GLOSSARY_TERM
 id: omop:Person
 name: OMOP CDM Person
-definition: "TODO"
+definition: "Table OMOP CDM PERSON : une ligne par personne, avec ses données démographiques"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:VisitOccurrence
 name: OMOP CDM VisitOccurrence
-definition: "TODO"
+definition: "Table OMOP CDM VISIT_OCCURRENCE : périodes pendant lesquelles une personne est en contact avec le système de soins"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:Location
 name: OMOP CDM Location
-definition: "TODO"
+definition: "Table OMOP CDM LOCATION : adresses et localisations géographiques des personnes et des lieux de soins"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:Death
 name: OMOP CDM Death
-definition: "TODO"
+definition: "Table OMOP CDM DEATH : date et cause du décès d'une personne"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:VisitDetail
 name: OMOP CDM VisitDetail
-definition: "TODO"
+definition: "Table OMOP CDM VISIT_DETAIL : détail d'une visite, comme les passages successifs dans des unités de soins"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:ConditionOccurrence
 name: OMOP CDM ConditionOccurrence
-definition: "TODO"
+definition: "Table OMOP CDM CONDITION_OCCURRENCE : maladies, diagnostics et symptômes enregistrés pour une personne"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:DrugExposure
 name: OMOP CDM DrugExposure
-definition: "TODO"
+definition: "Table OMOP CDM DRUG_EXPOSURE : expositions d'une personne à un médicament, prescrites ou administrées"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:ProcedureOccurrence
 name: OMOP CDM ProcedureOccurrence
-definition: "TODO"
+definition: "Table OMOP CDM PROCEDURE_OCCURRENCE : actes diagnostiques ou thérapeutiques réalisés sur une personne"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:Measurement
 name: OMOP CDM Measurement
-definition: "TODO"
+definition: "Table OMOP CDM MEASUREMENT : mesures et examens structurés, comme les résultats de biologie et les constantes"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_TERM
 id: omop:Observation
 name: OMOP CDM Observation
-definition: "TODO"
+definition: "Table OMOP CDM OBSERVATION : faits cliniques sur une personne qui ne relèvent pas des autres tables, comme le mode de vie"
 parentNode: omop:Concept
 ---
 kind: GLOSSARY_NODE
@@ -196,31 +196,31 @@ definition: "Vocabulaire des métiers de la santé"
 kind: GLOSSARY_TERM
 id: aphp:biologie
 name: Biologie
-definition: "TODO"
+definition: "Données issues des examens de biologie médicale : prescriptions, prélèvements et résultats"
 parentNode: aphp:healthcare
 ---
 kind: GLOSSARY_TERM
 id: aphp:medico-administrative
 name: Données médico-administratives
-definition: "TODO"
+definition: "Données d'identité, de venues et de séjours, et de codage PMSI, produites pour la gestion administrative des prises en charge"
 parentNode: aphp:healthcare
 ---
 kind: GLOSSARY_TERM
 id: aphp:imagerie
 name: Imagerie
-definition: "TODO"
+definition: "Données issues des examens d'imagerie médicale : images et informations associées"
 parentNode: aphp:healthcare
 ---
 kind: GLOSSARY_TERM
 id: aphp:document-medicaux
 name: Document médicaux
-definition: "TODO"
+definition: "Documents produits pendant la prise en charge, comme les comptes rendus et les ordonnances"
 parentNode: aphp:healthcare
 ---
 kind: GLOSSARY_TERM
 id: aphp:maternite
 name: Maternité
-definition: "TODO"
+definition: "Données relatives à la grossesse, à l'accouchement et aux naissances"
 parentNode: aphp:healthcare
 ---
 # Termes ajoutés pour couvrir les references glossaryTerms: qui n'avaient jamais eu leur

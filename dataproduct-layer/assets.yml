@@ -1001,6 +1001,7 @@ structuredProperties:
 kind: DATA_PRODUCT
 id: "7e9648368d3638abfb352c9585d5d567"
 name: "Activité générale Maternité"
+description: "Suivi de l'activité de maternité (patientes, antécédents, déroulement de l'accouchement, etc)."
 
 domains: "25fdababcd8169cae1dc99e7b638670c"
 
