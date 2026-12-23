@@ -24,13 +24,13 @@ Chaque répertoire correspond à une couche du pipeline de données et contient 
 La recette [`recipe-validate.toml`](./recipe-validate.toml) contrôle la cohérence du dépôt sans rien envoyer à DataHub :
 
 ```bash
-pip install "datahub-yaml-source>=0.11.0"
+pip install "datahub-yaml-source>=0.12.0"
 datahub ingest -c recipe-validate.toml
 ```
 
 La commande échoue si un document cite un dataset, une colonne, un tag ou un terme non déclaré, si une clé YAML est dupliquée ou si un champ n'est pas reconnu. Une clé dupliquée ou un champ non reconnu l'arrête à la première erreur ; les références et colonnes en défaut sont listées ensemble. Le workflow [`validate.yml`](./.github/workflows/validate.yml) la lance sur chaque pull request et sur `main`.
 
-Pour importer ces métadonnées, listez de même les répertoires de couche dans `path`, et non la racine du dépôt : le connecteur lit tous les fichiers YAML qu'il trouve, y compris ceux de `.github/`.
+Pour importer ces métadonnées, `path` peut désigner la racine du dépôt à partir de la version 0.12.0 du connecteur. Une version antérieure lit aussi les fichiers YAML de `.github/` : listez plutôt les répertoires de couche dans `path`.
 
 ## Glossaire et modèle de domaine
 

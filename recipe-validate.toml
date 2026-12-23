@@ -1,7 +1,7 @@
 # Recette de validation, à lancer depuis la racine du dépôt avant de proposer une
 # modification. Rien n'est envoyé à DataHub : ni URL ni token nécessaires.
 #
-#   pip install "datahub-yaml-source>=0.11.0"
+#   pip install "datahub-yaml-source>=0.12.0"
 #   datahub ingest -c recipe-validate.toml
 #
 # En TOML et non en YAML : un import qui lit tout le dépôt prendrait sinon la recette
@@ -11,18 +11,8 @@
 type = "yaml"
 
 [source.config]
-# Une entrée par couche, à compléter si une couche est ajoutée. Pas "." : le connecteur
-# lirait aussi le workflow de .github/, qui n'est pas un document de métadonnées.
-path = [
-  "setup",
-  "raw-layer",
-  "transform-layer",
-  "semantic-layer",
-  "sharing-layer",
-  "quality-layer",
-  "observability-layer",
-  "dataproduct-layer",
-]
+# Tout le dépôt. Le connecteur ignore les dossiers cachés, dont .github/, depuis la 0.12.0.
+path = "."
 # Dépôt autonome : tout dataset cité (lineage, clés étrangères, data products...) doit
 # être déclaré ici.
 external_datasets = []
