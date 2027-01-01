@@ -24,7 +24,7 @@ Chaque répertoire correspond à une couche du pipeline de données et contient 
 La recette [`recipe-validate.toml`](./recipe-validate.toml) contrôle la cohérence du dépôt sans rien envoyer à DataHub :
 
 ```bash
-pip install "datahub-yaml-source>=0.12.0"
+pip install "datahub-yaml-source>=0.14.0"
 datahub ingest -c recipe-validate.toml
 ```
 
