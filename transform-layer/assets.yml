@@ -11450,10 +11450,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_patient
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_patient_adresse_to_raw_layer__2026-05-25T08:00:00"
@@ -11476,10 +11472,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_patient_adresse
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_donnees_pmsi_to_raw_layer__2026-05-25T08:00:00"
@@ -11502,10 +11494,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_donnees_pmsi
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_diagnostics_to_raw_layer__2026-05-25T08:00:00"
@@ -11528,10 +11516,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_diagnostics
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_biologie_to_raw_layer__2026-05-25T08:00:00"
@@ -11554,10 +11538,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_biologie
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_actes_to_raw_layer__2026-05-25T08:00:00"
@@ -11580,10 +11560,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_actes
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_prescription_to_raw_layer__2026-05-25T08:00:00"
@@ -11606,10 +11582,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_prescription
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_dossier_soins_to_raw_layer__2026-05-25T08:00:00"
@@ -11632,10 +11604,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_dossier_soins
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_posologie_to_raw_layer__2026-05-25T08:00:00"
@@ -11658,10 +11626,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_posologie
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_administration_to_raw_layer__2026-05-25T08:00:00"
@@ -11684,10 +11648,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_administration
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 ---
 kind: DATA_PROCESS_INSTANCE
 id: "airflow_ehr_style_vie_to_raw_layer__2026-05-25T08:00:00"
@@ -11710,10 +11670,6 @@ outputs:
   - platform: duckdb
     name: warehouse_raw-layer_style_vie
     env: PROD
-runEvents:
-  - status: STARTED
-    timestampMillis: 1779696000000
-    attempt: 1
 
 # ── Flow : duckdb_fhir_semantic_layer_to_postgres_semantic_layer ─────────────
 ---
