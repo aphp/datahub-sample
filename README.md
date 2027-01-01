@@ -48,4 +48,4 @@ Les contributions sont les bienvenues via issues et pull requests sur [github.co
 
 ## Licence
 
-Ce projet est distribué sous licence [Apache 2.0](./LICENSE).
+Apache-2.0 — voir [LICENSE](LICENSE). Développé par David Ouagne.
