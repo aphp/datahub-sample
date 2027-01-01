@@ -934,7 +934,6 @@ subTypes: S3_BUCKET
 tags:
   - "fhir"
   - "ndjson"
-  - "bulk-export"
 ---
 kind: DATASET
 name: sharing_layer_Patient.ndjson
